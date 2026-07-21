@@ -1,2 +1,7 @@
 streamlit
-google-generativeai
+google-generativeaistreamlit
+groq
+gtts
+numpy
+matplotlib
+pydub
