@@ -4,3 +4,4 @@ gtts
 numpy
 matplotlib
 pydub
+audioop-lts
